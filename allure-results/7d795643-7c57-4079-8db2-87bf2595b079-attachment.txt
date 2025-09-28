@@ -1,0 +1,36 @@
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+=== Starting bun add ===
+Adding 'bun' — start
+'bun' source/target OK
+Target present for 'bun'
+Drag attempt 1 for 'bun'
+Bun slot text: 'флюоресцентная булка r2-d3 (верх)
+988'
+✅ Drag 'bun' OK on 1
+Adding 'bun' — end
+Bun slot text: 'флюоресцентная булка r2-d3 (верх)
+988'
+Bun added OK
+=== Starting sauce add ===
+Adding 'sauce' — start
+'sauce' visible below — skip tab, scroll to h2 'Соусы'
+Scrolled to h2 'Соусы' OK
+'sauce' source/target OK
+Target present for 'sauce'
+Drag attempt 1 for 'sauce'
+Middle appeared
+✅ Drag 'sauce' OK on 1
+Adding 'sauce' — end
+Middle appeared
+Sauce added OK
+Final price: 2066
+Skipping Unauth check (logged in)
+Price before order: 2066
+Auth button visible OK
+Авторизован — 'Оформить' (click even if price=0)
+Visible click on ('xpath', "//button[contains(text(), 'Оформить заказ')]") OK
+Click time: 1.3s, success: True
+Driver quit successful
+Test completed successfully

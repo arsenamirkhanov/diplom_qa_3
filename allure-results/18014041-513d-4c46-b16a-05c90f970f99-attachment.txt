@@ -1,0 +1,3 @@
+Visible click on ('css selector', "a[href='/forgot-password']") OK
+Driver quit successful
+Test completed successfully

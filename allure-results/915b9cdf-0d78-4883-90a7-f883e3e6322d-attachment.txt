@@ -1,0 +1,3 @@
+Visible click on ('xpath', "//div[contains(@class, 'tab_tab__1SPyG') and .//span[text()='Булки']]") OK
+Driver quit successful
+Test completed successfully

@@ -1,0 +1,8 @@
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+Visible click on ('css selector', "a.AppHeader_header__link__3D_hX[href='/account']") OK
+URL after profile nav: https://stellarburgers.nomoreparties.site/account/profile
+URL after order history: https://stellarburgers.nomoreparties.site/account/order-history
+Driver quit successful
+Test completed successfully

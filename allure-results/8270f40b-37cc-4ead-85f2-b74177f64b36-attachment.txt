@@ -1,0 +1,3 @@
+Visible click on ('css selector', "a.AppHeader_header__link__3D_hX[href='/feed']") OK
+Driver quit successful
+Test completed successfully
