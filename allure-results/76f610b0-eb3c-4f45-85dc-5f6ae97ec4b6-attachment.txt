@@ -1,0 +1,35 @@
+Adding 'bun' — start
+'bun' source/target OK
+Target present for 'bun'
+Drag attempt 1 for 'bun'
+Bun slot text: 'флюоресцентная булка r2-d3 (верх)
+988'
+✅ Drag 'bun' OK on 1
+Adding 'bun' — end
+Bun slot text: 'флюоресцентная булка r2-d3 (верх)
+988'
+Adding 'sauce' — start
+'sauce' visible below — skip tab, scroll to h2 'Соусы'
+Scrolled to h2 'Соусы' OK
+'sauce' source/target OK
+Target present for 'sauce'
+Drag attempt 1 for 'sauce'
+Middle appeared
+✅ Drag 'sauce' OK on 1
+Adding 'sauce' — end
+Middle appeared
+Adding 'filling' — start
+'filling' visible below — skip tab, scroll to h2 'Начинки'
+Scrolled to h2 'Начинки' OK
+'filling' source/target OK
+Target present for 'filling'
+Drag attempt 1 for 'filling'
+Middle appeared
+✅ Drag 'filling' OK on 1
+Adding 'filling' — end
+Middle appeared
+Find elements ('css selector', '.constructor-element:not(.constructor-element_pos_top):not(.constructor-element_pos_bottom)') OK (2 found)
+Middle elements count: 2
+Drag and drop OK — ингредиенты в корзине
+Driver quit successful
+Test completed successfully

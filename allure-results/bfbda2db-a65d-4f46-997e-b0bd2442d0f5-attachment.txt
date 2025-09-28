@@ -1,0 +1,5 @@
+Visible click on ('css selector', "a[href='/forgot-password']") OK
+Type before click: password
+Type after click: text
+Driver quit successful
+Test completed successfully

@@ -1,0 +1,4 @@
+Visible click on ('css selector', "a.AppHeader_header__link__3D_hX[href='/']") OK
+Section 'buns' visible: True
+Driver quit successful
+Test completed successfully

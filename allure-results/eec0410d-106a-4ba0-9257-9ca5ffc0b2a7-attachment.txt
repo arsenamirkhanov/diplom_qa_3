@@ -1,0 +1,13 @@
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+Opened URL: https://stellarburgers.nomoreparties.site/feed
+Feed displayed via h1
+Find elements ('css selector', 'ul.OrderFeed_list__OLh59 li.OrderHistory_listItem__2x95r') OK (50 found)
+Found 50 orders (new)
+Visible click on ('css selector', 'ul.OrderFeed_list__OLh59 li:first-child a.OrderHistory_link__1iNby') OK
+Clicked first order (new)
+Close button not found. Trying ESC key...
+Modal closed via ESC key
+Driver quit successful
+Test completed successfully

@@ -1,0 +1,18 @@
+Email visible: True, Password: True
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+URL after login: https://stellarburgers.nomoreparties.site/
+Logged in: True
+Price without ingredients: 0
+Order button found (enabled)
+Skipping Unauth check (logged in)
+Price before order: 0
+Auth button visible OK
+Авторизован — 'Оформить' (click even if price=0)
+Visible click on ('xpath', "//button[contains(text(), 'Оформить заказ')]") OK
+Click time: 1.3s, success: True
+Order click success without ingredients: True
+Modal visible without ingredients: True
+Driver quit successful
+Test completed successfully

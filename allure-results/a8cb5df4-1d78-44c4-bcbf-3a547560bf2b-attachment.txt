@@ -1,0 +1,15 @@
+Visible click on ('xpath', "//div[contains(@class, 'tab_tab__1SPyG') and .//span[text()='Булки']]") OK
+Section 'buns' visible: True
+Buns section active OK
+Visible click on ('xpath', "//div[contains(@class, 'tab_tab__1SPyG') and .//span[text()='Соусы']]") OK
+Section 'sauces' visible: True
+Sauces section active + ingredient found OK
+Visible click on ('xpath', "//div[contains(@class, 'tab_tab__1SPyG') and .//span[text()='Начинки']]") OK
+Section 'fillings' visible: True
+Fillings section active + ingredient found OK
+Visible click on ('xpath', "//div[contains(@class, 'tab_tab__1SPyG') and .//span[text()='Булки']]") OK
+Section 'buns' visible: True
+Navigation cycle complete OK
+Навигация между секциями работает — tabs switch + ingredients visible
+Driver quit successful
+Test completed successfully

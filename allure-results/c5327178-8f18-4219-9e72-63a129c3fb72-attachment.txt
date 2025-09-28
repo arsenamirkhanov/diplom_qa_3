@@ -1,0 +1,10 @@
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+Visible click on ('css selector', "a.AppHeader_header__link__3D_hX[href='/account']") OK
+URL in profile for logout: https://stellarburgers.nomoreparties.site/account/profile
+Logout clicked via JS
+Logout redirect to login OK
+URL after logout: https://stellarburgers.nomoreparties.site/login
+Driver quit successful
+Test completed successfully

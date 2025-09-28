@@ -1,0 +1,35 @@
+Попытка логина: meowmeow12@ya.ru / hciweubBIb1!
+Visible click on ('xpath', "//button[contains(text(), 'Войти')]") OK
+Логин успешен — на главной
+Adding 'bun' — start
+'bun' source/target OK
+Target present for 'bun'
+Drag attempt 1 for 'bun'
+Bun slot text: 'флюоресцентная булка r2-d3 (верх)
+988'
+✅ Drag 'bun' OK on 1
+Adding 'bun' — end
+Adding 'sauce' — start
+'sauce' visible below — skip tab, scroll to h2 'Соусы'
+Scrolled to h2 'Соусы' OK
+'sauce' source/target OK
+Target present for 'sauce'
+Drag attempt 1 for 'sauce'
+Middle appeared
+✅ Drag 'sauce' OK on 1
+Adding 'sauce' — end
+Skipping Unauth check (logged in)
+Price before order: 2066
+Auth button visible OK
+Авторизован — 'Оформить' (click even if price=0)
+Visible click on ('xpath', "//button[contains(text(), 'Оформить заказ')]") OK
+Click time: 1.3s, success: True
+Ожидаем обработки заказа на сервере...
+Текущий номер: 9999, ждем обновления...
+Реальный номер заказа получен: 297155
+Opened URL: https://stellarburgers.nomoreparties.site/feed
+Feed displayed via h1
+Find elements ('css selector', 'ul.OrderFeed_list__OLh59 li.OrderHistory_listItem__2x95r') OK (50 found)
+Found 50 orders (new)
+Driver quit successful
+Test completed successfully
